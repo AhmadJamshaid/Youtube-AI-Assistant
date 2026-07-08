@@ -5,6 +5,10 @@ langchain-text-splitters
 langchain-chroma
 transformers
 huggingface-hub
+sentence-transformers
+langchain-huggingface
+langchain-chroma
+chromadb
                
 faiss-cpu 
 tiktoken 
